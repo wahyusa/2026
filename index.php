@@ -3,5 +3,5 @@
 declare(strict_types=1);
 
 $year = 2026;
-$tick = 1846;
-$date = "2026-04-01";
+$tick = 1859;
+$date = "2026-04-02";
