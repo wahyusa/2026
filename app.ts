@@ -6,6 +6,6 @@ export interface LogEntry {
 
 export const entry: LogEntry = {
   year: 2026,
-  tick: 1926,
+  tick: 1934,
   date: "2026-04-06",
 };
