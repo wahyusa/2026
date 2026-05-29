@@ -1,7 +1,7 @@
 <script>
   export let year = 2026;
-  export let tick = 252;
-  export let date = "2026-05-27";
+  export let tick = 258;
+  export let date = "2026-05-29";
 </script>
 
 <p>{year} #{tick} ({date})</p>
