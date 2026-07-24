@@ -1,6 +1,6 @@
 <script>
   export let year = 2026;
-  export let tick = 3560;
+  export let tick = 3563;
   export let date = "2026-07-24";
 </script>
 
